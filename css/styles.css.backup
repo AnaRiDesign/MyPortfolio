@@ -1,0 +1,3805 @@
+/* Utility classes for removing user selection and drag behavior */
+.no-user-select {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.no-user-drag {
+  -webkit-user-drag: none;
+}
+
+/* Style the navbar */
+#navbar {
+  position: sticky;
+  top: 0;
+  overflow: hidden;
+  background-color: #FFFFFF;
+}
+
+/* Style the navbar */
+
+<! -- sticky menu bar -->
+
+.sticky {
+	position: -webkit-sticky;
+	position: sticky;
+	top: 20 left:40;
+}
+
+<! -- scroll behaviour -->
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-size: 20px;
+  text-align: left;
+}
+	.underline-on-hover: hover {
+  		text-decoration: underline;
+	}
+
+/* Slide-up reveal animation — only runs when element becomes visible (gets .is-visible) */
+.slide-up {
+    opacity: 0;
+    transform: translateY(20px);
+}
+.slide-up.delay-1 { --slide-up-delay: 0.12s; }
+.slide-up.delay-2 { --slide-up-delay: 0.30s; }
+.slide-up.delay-3 { --slide-up-delay: 0.50s; }
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.slide-up.is-visible {
+    animation-name: slideUp;
+    animation-duration: 600ms;
+    animation-timing-function: cubic-bezier(.2,.8,.2,1);
+    animation-fill-mode: forwards;
+    animation-delay: var(--slide-up-delay, 0s);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .slide-up,
+    .slide-up.is-visible {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+    }
+}
+
+/* Hero background is controlled by `#brqslm-f` background-image (no pseudo-element).
+   Revert to using a CSS background so the image behaves as before. */
+
+@media all {
+    #brqslm-cj {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 80px 0px;
+    }
+}
+@media all {
+    #brqslm-cc {
+        background-color: rgb(50, 51, 51);
+    }
+}
+@media all {
+    #brqslm-cf {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0px 0px 80px 0px;
+        font-weight: 500;
+    }
+}
+@media all {
+    #brqslm-cn {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 13px;
+        font-weight: 200;
+        margin: 40px 0px 40px 0px;
+        text-align: right;
+    }
+    #brqslm-cs {
+        margin: 80px 0px 0px 0px;
+        display: inline;
+        width: 100%;
+    }
+    #brqslm-c {
+        background-color: rgb(255, 255, 255);
+        margin: 0px 0px 0px 0px;
+    }
+}
+@media all {
+    #brqslm-cd {
+        text-align: left;
+        font-family:"Oxygen", sans-serif;
+        font-weight: 200;
+        margin: 80px 0px 80px 0px;
+        font-size: 30px;
+        color: rgb(65, 156, 226);
+        max-width: 750px;
+    }
+}
+@media all {
+    #brqslm-ck {
+        text-align: left;
+        font-family:"Oxygen", sans-serif;
+        font-weight: 200;
+        margin: 80px 0px 40px 0px;
+        font-size: 30px;
+        color: rgb(65, 156, 226);
+        max-width: 750px;
+    }
+}
+@media all {
+    #brqslm-cm {
+        font-family:"Oxygen", sans-serif;
+        font-size: 25px;
+        font-weight: 200;
+        padding: 0px 0px 0px 0px;
+        margin: 0px 0px 40px 0px;
+    }
+}
+@media all {
+    #brqslm-e a {
+        font-family:"Oxygen Mono", sans-serif;
+        color: rgb(65, 156, 226);
+        font-size: 16px;
+        margin: 6px 0px 0px 20px;
+    }
+}
+@media all {
+    #brqslm-d a {
+        font-size: 16px;
+        font-family:"Oxygen Mono", sans-serif;
+        color: rgb(65, 156, 226);
+        margin: 6px 0px 0px 0px;
+    }
+}
+@media all {
+    #brqslm-b a {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        color: rgb(65, 156, 226);
+        margin: 6px 0px 0px 0px;
+    }
+}
+@media all {
+    #brqslm-cg {
+        font-family:"Oxygen", sans-serif;
+        font-size: 25px;
+        font-weight: 200;
+        margin: 0px 0px 40px 0px;
+    }
+}
+@media all {
+    #brqslm-aw {
+        font-family:"Oxygen", sans-serif;
+        color: rgb(0, 0, 0);
+        font-size: 25px;
+        text-shadow: 0px 0px 0px;
+        margin: 0px 0px 0px -20px;
+    }
+}
+@media all {
+    #brqslm-av .navbar-inner {
+        background-image: url("none");
+        background-position: 0% 0%;
+        background-size: auto auto;
+        background-repeat: repeat;
+        background-attachment: scroll;
+        background-clip: border-box;
+        box-shadow: 0px 0px 0px 0px;
+        border-width: 0px 0px 0px 0px;
+        border-radius: 0px 0px 0px 0px;
+        background-color: rgba(255, 255, 255, 0.00);
+        margin: -42px 0px 20px 0px;
+        width: <null>;
+        text-align: left;
+    }
+}
+@media all {
+    #brqslm-i {
+        font-family:"Oxygen", sans-serif;
+        font-size: 65px;
+        margin: 50px 0px 0px 0px;
+        font-weight: 500;
+        line-height: 80px;
+        text-align: right;
+        color: rgb(255, 255, 255);
+    }
+}
+@media all {
+    #brqslm-j {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        margin: 20px 0px 10px 530px;
+        text-align: center;
+        color: rgb(65, 156, 226);
+        line-height: 20px;
+        width: 190px;
+        border-width: 1px 1px 1px 1px;
+        border-style: solid solid solid solid;
+        border-color: rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226);
+        height: 20px;
+        padding: 10px 0px 10px 0px;
+        float: right;
+    }
+}
+@media all {
+    #brqslm-h {
+        font-family:"Oxygen", sans-serif;
+        font-size: 30px;
+        line-height: 150%;
+        text-align: right;
+        font-weight: 200;
+        color: rgb(227, 245, 255);
+        opacity: 0.75;
+        margin: 25px 0px 10px 0px;
+    }
+}
+@media all {
+    #brqslm-f {
+        background-color: rgb(35, 35, 35);
+        margin: -15px 0px 0px 0px;
+        background-image: url("../img/iPhone-6-Isometric-view-Mockup.png");
+        background-position: 50px 270px;
+        background-size: 900px auto;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        background-clip: border-box;
+        height: 650px;
+    }
+}
+@media all {
+    #brqslm-cl {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        margin: 3px 0px 80px 0px;
+        text-align: center;
+        color: rgb(65, 156, 226);
+        line-height: 20px;
+        float: left;
+        padding: 10px 20px 10px 20px;
+        border-width: 1px 1px 1px 1px;
+        border-style: solid solid solid solid;
+        border-color: rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226);
+    }
+}
+@media all {
+    #brqslm-co {
+        font-family:"Oxygen", sans-serif;
+        font-size: 25px;
+        font-weight: 200;
+        color: rgb(65, 156, 226);
+        margin: 0px 8px 10px 0px;
+    }
+    #brqslm-cp {
+        font-family:"Oxygen", sans-serif;
+        font-size: 25px;
+        font-weight: 200;
+        color: rgb(96, 203, 178);
+        margin: 0px 0px 10px 0px;
+    }
+    #brqslm-bu {
+        text-align: left;
+        font-family:"Oxygen", sans-serif;
+        font-weight: 200;
+        margin: 80px 0px 30px 0px;
+        color: rgb(20, 65, 123);
+        font-size: 35px;
+        line-height: 50px;
+    }
+}
+@media all {
+    #brqslm-m {
+        text-align: left;
+        font-family:"Oxygen", sans-serif;
+        font-weight: 200;
+        margin: 80px 0px 30px 0px;
+        color: rgb(93, 84, 194);
+        font-size: 35px;
+        line-height: 50px;
+    }
+}
+@media all {
+    #brqslm-l {
+        margin: 80px 0px 51px 0px;
+    }
+}
+@media all {
+    #brqslm-k {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+}
+@media all {
+    #brqslm-ab {
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-at {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+}
+@media all {
+    #brqslm-q {
+        text-align: left;
+        font-family:"Oxygen", sans-serif;
+        font-weight: 200;
+        margin: 80px 0px 30px 0px;
+        color: rgb(83, 151, 190);
+        font-size: 35px;
+        line-height: 50px;
+    }
+}
+@media all {
+    #brqslm-o {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        margin: 0px 0px 80px 0px;
+        text-align: center;
+        color: rgb(65, 156, 226);
+        line-height: 20px;
+        border-width: 1px 1px 1px 1px;
+        border-style: solid solid solid solid;
+        border-color: rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226);
+        padding: 10px 0px 10px 0px;
+    }
+}
+@media all {
+    #brqslm-s {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        margin: 0px 0px 80px 0px;
+        text-align: center;
+        color: rgb(65, 156, 226);
+        line-height: 20px;
+        border-width: 1px 1px 1px 1px;
+        border-style: solid solid solid solid;
+        border-color: rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226);
+        padding: 10px 0px 10px 0px;
+    }
+}
+@media all {
+    #brqslm-bw {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        margin: 0px 0px 80px 0px;
+        text-align: center;
+        color: rgb(65, 156, 226);
+        line-height: 20px;
+        border-width: 1px 1px 1px 1px;
+        border-style: solid solid solid solid;
+        border-color: rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226);
+        padding: 10px 0px 10px 0px;
+    }
+}
+@media all {
+    #brqslm-r {
+        margin: 80px 0px 51px 0px;
+    }
+}
+@media all {
+    #brqslm-bt {
+        margin: 80px 0px 51px 0px;
+    }
+}
+@media all {
+    #brqslm-a {
+        margin: 80px 0px 80px 0px;
+    }
+    #brqslm-u {
+        background-color: rgba(168, 169, 183, 0.13);
+        margin: -0px 0px 0px 0px;
+        background-image: url("none");
+        background-position: 0% 0%;
+        background-size: auto auto;
+        background-repeat: repeat;
+        background-attachment: scroll;
+        background-clip: border-box;
+    }
+}
+@media all {
+    #brqslm-ci a {
+        font-family:"Oxygen Mono", sans-serif;
+        font-weight: 400;
+        font-size: 16px;
+    }
+    #brqslm-ci {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 40px 0px 0px 0px;
+        color: rgb(53, 53, 53);
+        background-color: rgba(168, 169, 183, 0.13);
+        padding: 10px 10px 10px 10px;
+        border-width: 1px 1px 1px 1px;
+        border-style: solid solid solid solid;
+        border-color: rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208);
+    }
+}
+@media all {
+    #brqslm-ff a {
+        font-family:"Oxygen Mono", sans-serif;
+        font-weight: 400;
+        font-size: 16px;
+    }
+    #brqslm-ff {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 20px 0px 0px 0px;
+        color: rgb(53, 53, 53);
+        background-color: rgba(168, 169, 183, 0.13);
+        padding: 10px 10px 10px 10px;
+        border-width: 1px 1px 1px 1px;
+        border-style: solid solid solid solid;
+        border-color: rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208);
+    }
+}
+@media all {
+    #brqslm-fj a {
+        font-family:"Oxygen Mono", sans-serif;
+        font-weight: 400;
+        font-size: 16px;
+    }
+    #brqslm-fj {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 20px 0px 60px 0px;
+        color: rgb(53, 53, 53);
+        background-color: rgba(168, 169, 183, 0.13);
+        padding: 10px 10px 10px 10px;
+        border-width: 1px 1px 1px 1px;
+        border-style: solid solid solid solid;
+        border-color: rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208);
+    }
+}
+@media all {
+    #brqslm-ce {
+        margin: 0px 0px 0px 0px;
+        border-width: 1px 0 0 0;
+        border-style: solid none none none;
+        border-color: rgb(208, 208, 208) transparent transparent transparent;
+    }
+}
+@media all {
+    #brqslm-n {
+        margin: 0px 0px 40px 0px;
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+    }
+    #brqslm-t {
+        margin: 0px 0px 40px 0px;
+        font-family:"Oxygen Mono", sans-serif;
+        text-align: left;
+        font-size: 16px;
+        line-height: 24px;
+    }
+}
+@media all {
+    #brqslm-bv {
+        margin: 0px 0px 40px 0px;
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+    }
+}
+@media all {
+    #brqslm-bh {
+        font-family:"Oxygen", sans-serif;
+        font-size: 70px;
+        margin: 100px 0px 40px 0px;
+        font-weight: 500;
+        line-height: 75px;
+        text-align: center;
+        color: rgb(255, 255, 255);
+    }
+}
+@media all {
+    #brqslm-bb {
+        text-align: center;
+        color: rgba(242, 254, 243, 0.00);
+    }
+    #brqslm-bl {
+        text-align: left;
+        font-family:"Oxygen", sans-serif;
+        font-weight: 200;
+        margin: 80px 0px 80px 0px;
+        font-size: 30px;
+        color: rgb(65, 156, 226);
+        max-width: 700px;
+    }
+    #brqslm-bn {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-v {
+        border-width: 1px 1px 1px 1px;
+        border-style: solid solid solid solid;
+        border-color: rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208);
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-ad {
+        margin: 0px 0px 60px 0px;
+        border-width: 1px 1px 1px 1px;
+        border-style: solid solid solid solid;
+        border-color: rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208);
+    }
+    #brqslm-ah {
+        text-align: left;
+        font-family:"Oxygen", sans-serif;
+        font-weight: 200;
+        margin: 80px 0px 80px 0px;
+        font-size: 30px;
+        color: rgb(65, 156, 226);
+        max-width: 700px;
+    }
+    #brqslm-ag {
+        font-family:"Oxygen", sans-serif;
+        font-size: 30px;
+        line-height: 40px;
+        margin: 0px 0px 80px 0px;
+        color: rgb(65, 156, 226);
+        font-weight: 200;
+    }
+    #brqslm-be {
+        background-image: url("../img/briqs-imac-presentation-image_smaller-1.jpeg");
+        background-position: 0% 0%;
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        background-clip: border-box;
+        height: 490px;
+    }
+}
+@media all {
+    #brqslm-bk {
+        color: rgb(242, 254, 243);
+        font-size: 20px;
+        font-family:"Oxygen", sans-serif;
+        font-weight: 200;
+        margin: 0px 100px 100px 100px;
+        text-align: center;
+        line-height: 35px;
+    }
+}
+@media all {
+    #brqslm-af {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-ax {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-bs {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-ct {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-cu {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+        opacity: 1.00;
+    }
+    #brqslm-cv {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-cz {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-da {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+        opacity: 1.00;
+    }
+    #brqslm-dc {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-dd {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+        opacity: 1.00;
+    }
+    #brqslm-cy {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-de {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+        opacity: 1.00;
+    }
+    #brqslm-dg {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-dh {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+        opacity: 1.00;
+    }
+    #brqslm-dj {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-dk {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+        opacity: 1.00;
+    }
+    #brqslm-dl {
+        font-family:"Oxygen", sans-serif;
+        font-size: 30px;
+        line-height: 40px;
+        margin: 0px 0px 80px 0px;
+        color: rgb(65, 156, 226);
+        font-weight: 200;
+    }
+    #brqslm-do {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+        opacity: 1.00;
+    }
+    #brqslm-ak {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+    }
+    #brqslm-x {
+        font-family:"Oxygen", sans-serif;
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+    }
+    #brqslm-dp {
+        font-family:"Oxygen", sans-serif;
+        font-size: 30px;
+        line-height: 40px;
+        margin: 0px 0px 80px 0px;
+        color: rgb(65, 156, 226);
+        font-weight: 200;
+    }
+    #brqslm-g {
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-dq {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-dr {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+        opacity: 1.00;
+    }
+    #brqslm-dt {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-du {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+        opacity: 1.00;
+    }
+    #brqslm-ea {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+        opacity: 1.00;
+    }
+    #brqslm-es {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 13px;
+        font-weight: 200;
+        margin: 40px 0px 40px 0px;
+        text-align: right;
+    }
+    #brqslm-dv {
+        margin: 0px 0px 20px 0px;
+        border-width: 1px 1px 1px 1px;
+        border-style: solid solid solid solid;
+        border-color: rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208);
+    }
+    #brqslm-dw {
+        margin: 0px 0px 20px 0px;
+        border-width: 1px 1px 1px 1px;
+        border-style: solid solid solid solid;
+        border-color: rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208);
+    }
+    #brqslm-dx {
+        margin: 0px 0px 20px 0px;
+        border-width: 1px 1px 1px 1px;
+        border-style: solid solid solid solid;
+        border-color: rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208);
+    }
+    #brqslm-eh {
+        background-color: rgb(255, 255, 255);
+        padding: 20px 20px 10px 20px;
+        border-width: 1px 1px 1px 1px;
+        border-style: solid solid solid solid;
+        border-color: rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208);
+        margin: 0px 0px 20px 0px;
+    }
+    #brqslm-ei {
+        background-color: rgb(255, 255, 255);
+        padding: 20px 20px 10px 20px;
+        border-width: 1px 1px 1px 1px;
+        border-style: solid solid solid solid;
+        border-color: rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208);
+        margin: 0px 0px 20px 0px;
+    }
+}
+@media all {
+    #brqslm-az {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+        opacity: 1.00;
+    }
+}
+@media all {
+    #brqslm-ej {
+        text-align: left;
+        font-family:"Oxygen", sans-serif;
+        font-weight: 200;
+        margin: 0px 0px 30px 0px;
+        color: rgb(20, 65, 123);
+        font-size: 22px;
+        line-height: 35px;
+    }
+}
+@media all {
+    #brqslm-ek {
+        margin: 0px 0px 40px 0px;
+    }
+}
+@media all {
+    #brqslm-eg {
+        margin: 0px 0px 40px 0px;
+        padding: 0px 0px 0px 0px;
+    }
+}
+@media all {
+    #brqslm-ee {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        margin: 0px 0px 20px 0px;
+        text-align: center;
+        color: rgb(65, 156, 226);
+        line-height: 20px;
+        border-width: 1px 1px 1px 1px;
+        border-style: solid solid solid solid;
+        border-color: rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226);
+        padding: 10px 0px 10px 0px;
+    }
+}
+@media all {
+    #brqslm-el {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        margin: 0px 0px 20px 0px;
+        text-align: center;
+        color: rgb(65, 156, 226);
+        line-height: 20px;
+        border-width: 1px 1px 1px 1px;
+        border-style: solid solid solid solid;
+        border-color: rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226);
+        padding: 10px 0px 10px 0px;
+    }
+}
+@media all {
+    #brqslm-ez {
+        font-family:"Oxygen", sans-serif;
+        font-size: 30px;
+        line-height: 40px;
+        margin: 0px 0px 80px 0px;
+        color: rgb(65, 156, 226);
+        font-weight: 200;
+    }
+    #brqslm-aa {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-fa {
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-br {
+        font-family:"Oxygen", sans-serif;
+        font-size: 30px;
+        line-height: 40px;
+        margin: 0px 0px 80px 0px;
+        color: rgb(65, 156, 226);
+        font-weight: 200;
+    }
+    #brqslm-fd {
+        font-family:"Oxygen", sans-serif;
+        font-size: 30px;
+        line-height: 40px;
+        margin: 0px 0px 80px 0px;
+        color: rgb(65, 156, 226);
+        font-weight: 200;
+    }
+    #brqslm-bj {
+        background-color: rgb(255, 255, 255);
+    }
+    #brqslm-ba {
+        margin: 0px 0px 20px 0px;
+    }
+    #brqslm-gi .navbar-inner {
+        margin: 23px 0px 20px 0px;
+        background-color: rgba(255, 255, 255, 0.00);
+        background-image: url("none");
+        background-position: 0% 0%;
+        background-size: auto auto;
+        background-repeat: repeat;
+        background-attachment: scroll;
+        background-clip: border-box;
+        box-shadow: 0px 0px 0px 0px;
+        border-style: none none none none;
+    }
+    #brqslm-gl {
+        font-family:"Oxygen", sans-serif;
+        font-size: 25px;
+        color: rgb(0, 0, 0);
+        margin: 0px 0px 0px -20px;
+    }
+    #brqslm-en a {
+        font-family:"Oxygen Mono", sans-serif;
+        color: rgb(65, 156, 226);
+        font-size: 16px;
+        margin: 6px 0px 0px 0px;
+    }
+    #brqslm-eo a {
+        font-family:"Oxygen Mono", sans-serif;
+        color: rgb(65, 156, 226);
+        font-size: 16px;
+        margin: 6px 0px 0px 0px;
+    }
+    #brqslm-em a {
+        font-family:"Oxygen Mono", sans-serif;
+        color: rgb(65, 156, 226);
+        font-size: 16px;
+        margin: 6px 0px 0px 20px;
+    }
+    #brqslm-gj {
+        background-color: rgb(35, 35, 35);
+        margin: -25px 0px 0px 0px;
+    }
+}
+@media all {
+    #brqslm-ed {
+        font-family:"Oxygen", sans-serif;
+        font-size: 30px;
+        line-height: 40px;
+        margin: 40px 0px 40px 22px;
+        color: rgb(65, 156, 226);
+        font-weight: 200;
+    }
+    #brqslm-ef {
+        text-align: left;
+        font-family:"Oxygen", sans-serif;
+        font-weight: 200;
+        margin: 0px 0px 30px 0px;
+        color: rgb(83, 151, 190);
+        font-size: 22px;
+        line-height: 35px;
+        padding: 0px 0px 0px 0px;
+    }
+}
+@media all {
+    #brqslm-ay {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+}
+@media all {
+    #brqslm-bm {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-gb {
+        font-family:"Oxygen", sans-serif;
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+    }
+    #brqslm-fv {
+        font-family:"Oxygen", sans-serif;
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+    }
+    #brqslm-er {
+        background-color: rgba(168, 169, 183, 0.13);
+        padding: 0px 20px 60px 20px;
+    }
+}
+@media all {
+    #brqslm-dy {
+        padding: 60px 20px 40px 20px;
+        background-color: rgba(168, 169, 183, 0.13);
+        margin: 0px 0px 80px 0px;
+    }
+}
+@media all {
+    #brqslm-y {
+        margin: 0px 0px 0px 0px;
+    }
+    #brqslm-ac {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 0px 0px;
+    }
+    #brqslm-w {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-ae {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-as {
+        padding: 40px 20px 20px 20px;
+        background-color: rgba(168, 169, 183, 0.13);
+        margin: 0px 0px 80px 0px;
+    }
+}
+@media all {
+    #brqslm-cw {
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-db {
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-cx {
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-df {
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-di {
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-dm {
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-dn {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+    }
+    #brqslm-ds {
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-eb {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-dz {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-ev {
+        text-align: center;
+        color: rgba(242, 254, 243, 0.00);
+    }
+    #brqslm-et {
+        text-align: left;
+        font-family:"Oxygen", sans-serif;
+        font-weight: 200;
+        margin: 80px 0px 80px 0px;
+        font-size: 30px;
+        color: rgb(65, 156, 226);
+        max-width: 700px;
+    }
+    #brqslm-fcx {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-fcs {
+        color: rgb(242, 254, 243);
+        font-size: 20px;
+        font-family:"Oxygen", sans-serif;
+        font-weight: 200;
+        margin: 0px 100px 100px 100px;
+        text-align: center;
+        line-height: 35px;
+    }
+}
+@media all {
+    #brqslm-fh {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-fz {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-fcw {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-fci {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-hx {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+        opacity: 1.00;
+    }
+    #brqslm-hp {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-hf {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+    }
+    #brqslm-fc {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 13px;
+        font-weight: 200;
+        margin: 40px 0px 40px 0px;
+        text-align: right;
+    }
+    #brqslm-hu {
+        background-color: rgb(255, 255, 255);
+        padding: 20px 20px 10px 20px;
+        border-width: 1px 1px 1px 1px;
+        border-style: solid solid solid solid;
+        border-color: rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208);
+        margin: 0px 0px 20px 0px;
+    }
+    #brqslm-hb {
+        background-color: rgb(255, 255, 255);
+        padding: 20px 20px 10px 20px;
+        border-width: 1px 1px 1px 1px;
+        border-style: solid solid solid solid;
+        border-color: rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208);
+        margin: 0px 0px 20px 0px;
+    }
+}
+@media all {
+    #brqslm-if {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+        opacity: 1.00;
+    }
+}
+@media all {
+    #brqslm-fg {
+        text-align: left;
+        font-family:"Oxygen", sans-serif;
+        font-weight: 200;
+        margin: 0px 0px 30px 0px;
+        color: rgb(20, 65, 123);
+        font-size: 22px;
+        line-height: 35px;
+    }
+}
+@media all {
+    #brqslm-ih {
+        margin: 0px 0px 40px 0px;
+    }
+}
+@media all {
+    #brqslm-fcy {
+        margin: 0px 0px 40px 0px;
+        padding: 0px 0px 0px 0px;
+    }
+}
+@media all {
+    #brqslm-hg {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        margin: 0px 0px 20px 0px;
+        text-align: center;
+        color: rgb(65, 156, 226);
+        line-height: 20px;
+        border-width: 1px 1px 1px 1px;
+        border-style: solid solid solid solid;
+        border-color: rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226);
+        padding: 10px 0px 10px 0px;
+    }
+}
+@media all {
+    #brqslm-gr {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        margin: 0px 0px 20px 0px;
+        text-align: center;
+        color: rgb(65, 156, 226);
+        line-height: 20px;
+        border-width: 1px 1px 1px 1px;
+        border-style: solid solid solid solid;
+        border-color: rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226);
+        padding: 10px 0px 10px 0px;
+    }
+}
+@media all {
+    #brqslm-ew {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-ge {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 30px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+        opacity: 1.00;
+    }
+    #brqslm-ii {
+        background-image: url("../img/MondadoriHeaderImage.jpeg");
+        background-position: 0% 0%;
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        background-clip: border-box;
+        height: 490px;
+    }
+}
+@media all {
+    #brqslm-ex {
+        text-align: left;
+        font-family:"Oxygen", sans-serif;
+        font-weight: 200;
+        margin: 0px 0px 30px 0px;
+        color: rgb(93, 84, 194);
+        font-size: 22px;
+        line-height: 35px;
+        padding: 0px 0px 0px 0px;
+    }
+}
+@media all {
+    #brqslm-ep {
+        background-color: rgb(255, 255, 255);
+    }
+    #brqslm-gm .navbar-inner {
+        margin: 23px 0px 20px 0px;
+        background-color: rgba(255, 255, 255, 0.00);
+        background-image: url("none");
+        background-position: 0% 0%;
+        background-size: auto auto;
+        background-repeat: repeat;
+        background-attachment: scroll;
+        background-clip: border-box;
+        box-shadow: 0px 0px 0px 0px;
+        border-style: none none none none;
+    }
+    #brqslm-gt {
+        font-family:"Oxygen", sans-serif;
+        font-size: 25px;
+        color: rgb(0, 0, 0);
+        margin: 0px 0px 0px -20px;
+    }
+    #brqslm-gh a {
+        font-family:"Oxygen Mono", sans-serif;
+        color: rgb(65, 156, 226);
+        font-size: 16px;
+        margin: 6px 0px 0px 20px;
+    }
+    #brqslm-fx a {
+        font-family:"Oxygen Mono", sans-serif;
+        color: rgb(65, 156, 226);
+        font-size: 16px;
+        margin: 6px 0px 0px 0px;
+    }
+    #brqslm-gs a {
+        font-family:"Oxygen Mono", sans-serif;
+        color: rgb(65, 156, 226);
+        font-size: 16px;
+        margin: 6px 0px 0px 0px;
+    }
+    #brqslm-fk {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+    }
+    #brqslm-cb {
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-fco {
+        font-family:"Oxygen", sans-serif;
+        font-size: 70px;
+        margin: 100px 0px 40px 0px;
+        font-weight: 500;
+        line-height: 75px;
+        text-align: center;
+        color: rgb(255, 255, 255);
+    }
+}
+@media all {
+    #brqslm-ga {
+        background-color: rgb(35, 35, 35);
+        margin: -25px -20px 0px -20px;
+    }
+}
+@media all {
+    #brqslm-fs {
+        font-family:"Oxygen", sans-serif;
+        font-size: 30px;
+        line-height: 40px;
+        margin: 40px 0px 40px 22px;
+        color: rgb(65, 156, 226);
+        font-weight: 200;
+    }
+    #brqslm-hq {
+        text-align: left;
+        font-family:"Oxygen Mono", sans-serif;
+        font-weight: 200;
+        margin: 0px 0px 40px 0px;
+        font-size: 16px;
+        color: rgb(35, 35, 35);
+        max-width: 700px;
+    }
+    #brqslm-fr {
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-fe {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-gp {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+        opacity: 1.00;
+    }
+}
+@media all {
+    #brqslm-gc {
+        margin: 0px 0px 80px 0px;
+        border-width: 1px 1px 1px 1px;
+        border-style: solid solid solid solid;
+        border-color: rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208);
+    }
+    #brqslm-ey {
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-gw {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 30px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+        opacity: 1.00;
+    }
+    #brqslm-cq {
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-ca {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+        color: rgb(35, 35, 35);
+    }
+    #brqslm-fp {
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-hh {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+    }
+    #brqslm-ai {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+    }
+    #brqslm-aj {
+        font-family:"Oxygen", sans-serif;
+        font-size: 30px;
+        line-height: 40px;
+        margin: 0px 0px 80px 0px;
+        color: rgb(65, 156, 226);
+        font-weight: 200;
+    }
+    #brqslm-gn {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 30px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+        opacity: 1.00;
+    }
+    #brqslm-fi {
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-eu {
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-he {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-fu {
+        background-color: rgba(168, 169, 183, 0.13);
+        padding: 0px 20px 60px 20px;
+    }
+}
+@media all {
+    #brqslm-al {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-am {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 30px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+        opacity: 1.00;
+    }
+}
+@media all {
+    #brqslm-an {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+        opacity: 1.00;
+    }
+}
+@media all {
+    #brqslm-hm {
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-gd {
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-fce {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-iur {
+        font-family:"Oxygen", sans-serif;
+        font-size: 70px;
+        margin: 100px 0px 40px 0px;
+        font-weight: 500;
+        line-height: 75px;
+        text-align: center;
+        color: rgb(255, 255, 255);
+    }
+}
+@media all {
+    #brqslm-iuj {
+        text-align: center;
+        color: rgba(242, 254, 243, 0.00);
+    }
+    #brqslm-iub {
+        text-align: left;
+        font-family:"Oxygen", sans-serif;
+        font-weight: 200;
+        margin: 80px 0px 80px 0px;
+        font-size: 30px;
+        color: rgb(65, 156, 226);
+        max-width: 700px;
+    }
+    #brqslm-is {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-ghf {
+        color: rgb(242, 254, 243);
+        font-size: 20px;
+        font-family:"Oxygen", sans-serif;
+        font-weight: 200;
+        margin: 0px 100px 100px 100px;
+        text-align: center;
+        line-height: 35px;
+    }
+}
+@media all {
+    #brqslm-iu {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+        opacity: 1.00;
+    }
+    #brqslm-ghc {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-iua {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+        opacity: 1.00;
+    }
+    #brqslm-iw {
+        font-family:"Oxygen", sans-serif;
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+    }
+    #brqslm-hj {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+    }
+    #brqslm-ghi {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 13px;
+        font-weight: 200;
+        margin: 40px 0px 40px 0px;
+        text-align: right;
+    }
+    #brqslm-ghe {
+        background-color: rgb(255, 255, 255);
+        padding: 20px 20px 10px 20px;
+        border-width: 1px 1px 1px 1px;
+        border-style: solid solid solid solid;
+        border-color: rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208);
+        margin: 0px 0px 20px 0px;
+    }
+    #brqslm-ho {
+        background-color: rgb(255, 255, 255);
+        padding: 20px 20px 10px 20px;
+        border-width: 1px 1px 1px 1px;
+        border-style: solid solid solid solid;
+        border-color: rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208);
+        margin: 0px 0px 20px 0px;
+    }
+}
+@media all {
+    #brqslm-iud {
+        margin: 0px 0px 40px 0px;
+    }
+}
+@media all {
+    #brqslm-gz {
+        margin: 0px 0px 40px 0px;
+        padding: 0px 0px 0px 0px;
+    }
+}
+@media all {
+    #brqslm-gf {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        margin: 0px 0px 20px 0px;
+        text-align: center;
+        color: rgb(65, 156, 226);
+        line-height: 20px;
+        border-width: 1px 1px 1px 1px;
+        border-style: solid solid solid solid;
+        border-color: rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226);
+        padding: 10px 0px 10px 0px;
+    }
+}
+@media all {
+    #brqslm-iut {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        margin: 0px 0px 20px 0px;
+        text-align: center;
+        color: rgb(65, 156, 226);
+        line-height: 20px;
+        border-width: 1px 1px 1px 1px;
+        border-style: solid solid solid solid;
+        border-color: rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226);
+        padding: 10px 0px 10px 0px;
+    }
+}
+@media all {
+    #brqslm-ium {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-iul {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-iup {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-gg {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 30px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+        opacity: 1.00;
+    }
+    #brqslm-gq {
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-iuu {
+        text-align: left;
+        font-family:"Oxygen", sans-serif;
+        font-weight: 200;
+        margin: 0px 0px 30px 0px;
+        color: rgb(93, 84, 194);
+        font-size: 22px;
+        line-height: 35px;
+        padding: 0px 0px 0px 0px;
+    }
+}
+@media all {
+    #brqslm-ha {
+        background-color: rgb(255, 255, 255);
+    }
+    #brqslm-gx .navbar-inner {
+        margin: 23px 0px 20px 0px;
+        background-color: rgba(255, 255, 255, 0.00);
+        background-image: url("none");
+        background-position: 0% 0%;
+        background-size: auto auto;
+        background-repeat: repeat;
+        background-attachment: scroll;
+        background-clip: border-box;
+        box-shadow: 0px 0px 0px 0px;
+        border-style: none none none none;
+    }
+    #brqslm-gu {
+        font-family:"Oxygen", sans-serif;
+        font-size: 25px;
+        color: rgb(0, 0, 0);
+        margin: 0px 0px 0px -20px;
+    }
+    #brqslm-gy a {
+        font-family:"Oxygen Mono", sans-serif;
+        color: rgb(65, 156, 226);
+        font-size: 16px;
+        margin: 6px 0px 0px 20px;
+    }
+    #brqslm-gv a {
+        font-family:"Oxygen Mono", sans-serif;
+        color: rgb(65, 156, 226);
+        font-size: 16px;
+        margin: 6px 0px 0px 0px;
+    }
+    #brqslm-hc a {
+        font-family:"Oxygen Mono", sans-serif;
+        color: rgb(65, 156, 226);
+        font-size: 16px;
+        margin: 6px 0px 0px 0px;
+    }
+    #brqslm-fy {
+        background-color: rgb(35, 35, 35);
+        margin: -25px 0px 0px 0px;
+    }
+}
+@media all {
+    #brqslm-iuk {
+        font-family:"Oxygen", sans-serif;
+        font-size: 30px;
+        line-height: 40px;
+        margin: 40px 0px 40px 22px;
+        color: rgb(65, 156, 226);
+        font-weight: 200;
+    }
+    #brqslm-ht {
+        text-align: left;
+        font-family:"Oxygen", sans-serif;
+        font-weight: 200;
+        margin: 0px 0px 30px 0px;
+        color: rgb(83, 151, 190);
+        font-size: 22px;
+        line-height: 35px;
+    }
+}
+@media all {
+    #brqslm-iuh {
+        background-image: url("../img/AllianzHomeMockUp.jpeg");
+        background-position: 0% 0%;
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        background-clip: border-box;
+        height: 490px;
+    }
+}
+@media all {
+    #brqslm-hk {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+        opacity: 1.00;
+    }
+    #brqslm-iuc {
+        background-color: rgb(2, 20, 49);
+    }
+}
+@media all {
+    #brqslm-fm {
+        margin: 40px 0px 40px 0px;
+    }
+    #brqslm-hn {
+        margin: 80px 0px 0px 0px;
+    }
+}
+@media all {
+    #brqslm-z {
+        font-family:"Oxygen", sans-serif;
+        font-size: 30px;
+        line-height: 40px;
+        margin: 0px 0px 80px 0px;
+        color: rgb(65, 156, 226);
+        font-weight: 200;
+    }
+    #brqslm-ao {
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-ap {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+        opacity: 1.00;
+    }
+    #brqslm-bd {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 30px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+        opacity: 1.00;
+    }
+    #brqslm-bc {
+        text-align: left;
+        font-family:"Oxygen", sans-serif;
+        font-weight: 200;
+        margin: 0px 0px 80px 0px;
+        font-size: 30px;
+        color: rgb(65, 156, 226);
+        max-width: 700px;
+    }
+    #brqslm-bf {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-bg {
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-bi {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 30px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+        opacity: 1.00;
+    }
+    #brqslm-bo {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+    }
+    #brqslm-bp {
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-bq {
+        font-family:"Oxygen", sans-serif;
+        font-size: 20px;
+        line-height: 30px;
+        margin: 0px 0px 40px 0px;
+        font-weight: 500;
+        opacity: 1.00;
+    }
+    #brqslm-aq {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-ghg {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 80px 0px;
+    }
+    #brqslm-ius {
+        background-color: rgba(168, 169, 183, 0.13);
+        padding: 0px 20px 60px 20px;
+    }
+}
+@media all {
+    #brqslm-bx {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 14px;
+        line-height: 24px;
+        margin: 0px 0px 60px 0px;
+        font-style: italic;
+    }
+    #brqslm-by {
+        font-family:"Oxygen Mono", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        margin: 0px 0px 30px 0px;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-ck {
+        margin: 80px 0px 60px 0px;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-cm {
+        margin: 0px 0px 60px 0px;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-cg {
+        margin: 0px 0px 60px 0px;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-i {
+        margin: 87px 0px 0px 0px;
+        font-size: 110px;
+        line-height: 110px;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-j {
+        font-size: 18px;
+        line-height: 30px;
+        margin: 26px 0px 10px 0px;
+        padding: 10px 20px 20px 20px;
+        float: right;
+        width: 190px;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-h {
+        margin: 27px 0px 0px 0px;
+        font-size: 40px;
+        line-height: 55px;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-cl {
+        font-size: 18px;
+        line-height: 30px;
+        margin: 18px 0px 80px 0px;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-l {
+        width: 1000px;
+        margin: 80px 0px 80px 0px;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-o {
+        font-size: 18px;
+        line-height: 30px;
+        margin: 18px 0px 10px 0px;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-s {
+        font-size: 18px;
+        line-height: 30px;
+        margin: 18px 0px 10px 0px;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-bw {
+        font-size: 18px;
+        line-height: 30px;
+        margin: 18px 0px 10px 0px;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-r {
+        width: 1000px;
+        margin: 80px 0px 80px 0px;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-bt {
+        width: 1000px;
+        margin: 80px 0px 80px 0px;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-bh {
+        margin: 100px 0px 50px 0px;
+        font-size: 80px;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-bk {
+        margin: 0px 250px 100px 250px;
+        color: rgb(227, 245, 255);
+        text-align: center;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-ek {
+        width: 1000px;
+        margin: 0px 0px 20px 0px;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-eg {
+        width: 1000px;
+        margin: 0px 0px 20px 0px;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-ee {
+        font-size: 18px;
+        line-height: 30px;
+        margin: 18px 0px 20px 0px;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-el {
+        font-size: 18px;
+        line-height: 30px;
+        margin: 18px 0px 20px 0px;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-fcs {
+        margin: 0px 250px 100px 250px;
+        color: rgb(227, 245, 255);
+        text-align: center;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-ih {
+        width: 1000px;
+        margin: 0px 0px 20px 0px;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-fcy {
+        width: 1000px;
+        margin: 0px 0px 20px 0px;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-hg {
+        font-size: 18px;
+        line-height: 30px;
+        margin: 18px 0px 20px 0px;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-gr {
+        font-size: 18px;
+        line-height: 30px;
+        margin: 18px 0px 20px 0px;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-fco {
+        margin: 100px 0px 50px 0px;
+        font-size: 80px;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-iur {
+        margin: 100px 0px 50px 0px;
+        font-size: 80px;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-ghf {
+        margin: 0px 250px 100px 250px;
+        color: rgb(227, 245, 255);
+        text-align: center;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-iud {
+        width: 1000px;
+        margin: 0px 0px 20px 0px;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-gz {
+        width: 1000px;
+        margin: 0px 0px 20px 0px;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-gf {
+        font-size: 18px;
+        line-height: 30px;
+        margin: 18px 0px 20px 0px;
+    }
+}
+@media (min-width: 1200px) {
+    #brqslm-iut {
+        font-size: 18px;
+        line-height: 30px;
+        margin: 18px 0px 20px 0px;
+    }
+}
+@media (min-width: 768px) and (max-width: 979px) {
+    #brqslm-aw {
+        margin: 1px 0px 0px -20px;
+    }
+}
+@media (min-width: 768px) and (max-width: 979px) {
+    #brqslm-iuc {
+        margin: 0px -20px 0px -20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-cj {
+        margin: 0px 20px 40px 20px;
+    }
+    #brqslm-ch {
+        margin: -0px 0px 0px 0px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-cc {
+        margin: 0px -20px 0px -20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-cf {
+        margin: 0px 20px 60px 20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-c {
+        margin: 0px -20px -20px -20px;
+        padding: 0px 20px 0px 20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-cd {
+        margin: 60px 20px 60px 20px;
+        font-size: 28px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-cr {
+        padding: 0px 20px 0px 20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-e a {
+        margin: 8px 0px 0px 20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-d a {
+        margin: 8px 0px 0px 0px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-b a {
+        margin: 8px 0px 0px 0px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-aw {
+        margin: 3px 0px 0px 20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-av .navbar-inner {
+        margin: 0px 0px 20px 0px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-i {
+        margin: 50px 20px 0px 0px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-j {
+        margin: 10px 20px 10px 0px;
+        float: right;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-h {
+        margin: 15px 20px 10px 0px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-f {
+        margin: 0px -20px 0px -20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-cl {
+        margin: -41px 20px 60px 20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-bu {
+        margin: 80px 0px 30px 20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-l {
+        margin: 40px 0px 80px 0px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-k {
+        margin: 0px 20px 81px 20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-at {
+        margin: 0px 20px 81px 20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-q {
+        margin: 80px 0px 30px 20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-o {
+        margin: 0px 20px 10px 0px;
+        width: 200px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-s {
+        margin: 0px 20px 10px 20px;
+        width: 200px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-bw {
+        margin: 0px 20px 10px 20px;
+        width: 200px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-p {
+        padding: 0px 20px 0px 20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-r {
+        margin: 40px 0px 80px 0px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-bt {
+        margin: 40px 0px 80px 0px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-u {
+        margin: 0px -20px 0px -20px;
+        padding: 0px 20px 0px 20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-ci {
+        margin: 0px 20px 81px 20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-ff {
+        margin: 0px 20px 81px 20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-fj {
+        margin: 0px 20px 81px 20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-ce {
+        margin: 20px -20px 0px -20px;
+        padding: 0px 20px 0px 20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-t {
+        margin: 0px 20px 40px 20px;
+    }
+}
+
+@media (max-width: 767px) {
+    #brqslm-be {
+        margin: 0px -20px 0px -20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-bk {
+        padding: 0px 10px 0px 10px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-eq {
+        padding: 0px 20px 0px 20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-ej {
+        margin: 20px 0px 20px 0px;
+        font-size: 30px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-ek {
+        margin: 20px 0px -0px 0px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-eg {
+        margin: 20px 0px -0px 0px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-ee {
+        margin: 40px 20px 40px 0px;
+        width: 200px;
+        text-align: center;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-el {
+        margin: 40px 20px 40px 0px;
+        width: 200px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-gj {
+        margin: -25px -20px 0px -20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-ef {
+        margin: 20px 0px 20px 0px;
+        font-size: 30px;
+        padding: 0px 0px 0px 0px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-er {
+        margin: 0px -20px 0px -20px;
+        padding: 0px 20px 40px 20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-dy {
+        margin: 0px -20px 80px -20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-as {
+        margin: 0px -20px 60px -20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-fcs {
+        padding: 0px 10px 0px 10px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-fg {
+        margin: 20px 0px 20px 0px;
+        font-size: 30px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-ih {
+        margin: 20px 0px -0px 0px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-fcy {
+        margin: 20px 0px -0px 0px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-hg {
+        margin: 40px 20px 40px 0px;
+        width: 200px;
+        text-align: center;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-gr {
+        margin: 40px 20px 40px 0px;
+        width: 200px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-ii {
+        margin: 0px -20px 0px -20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-ex {
+        margin: 20px 0px 20px 0px;
+        font-size: 30px;
+        padding: 0px 0px 0px 0px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-ga {
+        margin: -25px -20px 0px -20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-fu {
+        margin: 0px -20px 0px -20px;
+        padding: 0px 20px 40px 20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-ghf {
+        padding: 0px 10px 0px 10px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-iud {
+        margin: 20px 0px -0px 0px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-gz {
+        margin: 20px 0px -0px 0px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-gf {
+        margin: 40px 20px 40px 0px;
+        width: 200px;
+        text-align: center;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-iut {
+        margin: 40px 20px 40px 0px;
+        width: 200px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-iuu {
+        margin: 20px 0px 20px 0px;
+        font-size: 30px;
+        padding: 0px 0px 0px 0px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-fy {
+        margin: -25px -20px 0px -20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-ht {
+        margin: 20px 0px 20px 0px;
+        font-size: 30px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-iuh {
+        margin: 0px -20px 0px -20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-iuc {
+        margin: 0px -20px 0px -20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-hn {
+        padding: 0px 20px 0px 20px;
+    }
+}
+@media (max-width: 767px) {
+    #brqslm-ius {
+        margin: 0px -20px 0px -20px;
+        padding: 0px 20px 40px 20px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-c {
+        margin: 20px -20px 0px -20px;
+        padding: 0px 20px 0px 20px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-cd {
+        font-size: 25px;
+        margin: 60px 20px 60px 20px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-cr {
+        padding: 0px 0px 0px 20px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-e a {
+        margin: 8px 0px 0px 0px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-d a {
+        margin: 8px 0px 0px 0px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-b a {
+        margin: 8px 0px 0px 0px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-cg {
+        line-height: 35px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-aw {
+        margin: 3px 0px 0px 5px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-av .navbar-inner {
+        margin: -53px 0px 20px 0px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-i {
+        margin: 40px 20px 0px 0px;
+        text-align: right;
+        font-size: 60px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-j {
+        margin: 0px 20px 40px 0px;
+        color: rgba(0, 0, 0, 0.00);
+        opacity: 0.00;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-h {
+        font-size: 25px;
+        margin: 9px 20px 10px 0px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-f {
+        height: 450px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-cl {
+        margin: 0px 20px 10px 25px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-bu {
+        margin: 80px 20px 30px 20px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-m {
+        margin: 80px 0px 30px 0px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-l {
+        margin: 80px 0px 51px 0px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-q {
+        margin: 54px 0px 30px 20px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-s {
+        margin: 0px 20px 10px 25px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-bw {
+        margin: 0px 20px 10px 25px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-p {
+        margin: 0px 0px 0px 0px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-r {
+        margin: 58px 0px 0px 0px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-bt {
+        padding: 0px 0px 0px 0px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-u {
+        margin: 20px -20px 0px -20px;
+        padding: 0px 20px 0px 20px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-ce {
+        margin: -42px -20px 0px -20px;
+        padding: 0px 20px 0px 20px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-t {
+        margin: 0px 20px 20px 20px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-bv {
+        margin: 0px 20px 20px 20px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-bh {
+        margin: 81px 0px 40px 0px;
+        font-size: 45px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-bk {
+        font-size: 16px;
+        padding: 0px 0px 0px 0px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-ar {
+        padding: 0px 20px 0px 20px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-az {
+        margin: 0px 0px 40px 0px;
+    }
+    #brqslm-au {
+        padding: 0px 20px 0px 20px;
+    }
+    #brqslm-eq {
+        padding: 0px 20px 0px 20px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-ej {
+        margin: 80px 20px 30px 20px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-ek {
+        margin: 58px 0px 0px 0px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-eg {
+        margin: 58px 0px 0px 0px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-ef {
+        margin: 54px 0px 30px 20px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-ay {
+        margin: 0px 0px 60px 0px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-er {
+        margin: 0px -20px 0px -20px;
+        padding: 0px 20px 60px 20px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-dy {
+        margin: 0px -20px 80px -20px;
+        padding: 40px 20px 20px 20px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-as {
+        margin: 0px -20px 60px -20px;
+        padding: 40px 20px 20px 20px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-fcs {
+        font-size: 16px;
+        padding: 0px 0px 0px 0px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-fb {
+        padding: 0px 20px 0px 20px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-if {
+        margin: 0px 0px 40px 0px;
+    }
+    #brqslm-hsd {
+        padding: 0px 20px 0px 20px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-fg {
+        margin: 80px 20px 30px 20px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-ih {
+        margin: 58px 0px 0px 0px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-fcy {
+        margin: 58px 0px 0px 0px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-ex {
+        margin: 54px 0px 30px 20px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-fco {
+        margin: 81px 20px 40px 20px;
+        font-size: 45px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-ga {
+        margin: -22px -20px 0px -20px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-gp {
+        margin: 0px 0px 40px 0px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-fu {
+        margin: 0px -20px 0px -20px;
+        padding: 0px 20px 60px 20px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-am {
+        margin: 0px 0px 40px 0px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-an {
+        margin: 0px 0px 40px 0px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-iur {
+        margin: 81px 0px 40px 0px;
+        font-size: 45px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-ghf {
+        font-size: 16px;
+        padding: 0px 0px 0px 0px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-ghh {
+        padding: 0px 20px 0px 20px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-iud {
+        margin: 58px 0px 0px 0px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-gz {
+        margin: 58px 0px 0px 0px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-iuu {
+        margin: 54px 0px 30px 20px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-ht {
+        margin: 80px 20px 30px 20px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-iuc {
+        padding: 0px 20px 0px 20px;
+        margin: 0px -20px 0px -20px;
+    }
+}
+@media (max-width: 480px) {
+    #brqslm-ius {
+        margin: 0px -20px 0px -20px;
+        padding: 0px 20px 60px 20px;
+    }
+}@media all {
+#brqslm-cj {
+font-family:"Oxygen Mono", sans-serif;
+font-size: 16px;
+line-height: 24px;
+margin: 0px 0px 80px 0px;
+}
+}
+@media (max-width: 767px) {
+#brqslm-cj {
+margin: 0px 20px 40px 20px;
+}
+}
+@media (max-width: 767px) {
+#brqslm-ch {
+margin: -0px 0px 0px 0px;
+}
+}
+@media all {
+#brqslm-cc {
+background-color: rgb(50, 51, 51);
+}
+}
+@media (max-width: 767px) {
+#brqslm-cc {
+margin: 0px -20px 0px -20px;
+}
+}
+@media all {
+#brqslm-cf {
+font-family:"Oxygen", sans-serif;
+font-size: 20px;
+line-height: 24px;
+margin: 0px 0px 80px 0px;
+font-weight: 500;
+}
+}
+@media (max-width: 767px) {
+#brqslm-cf {
+margin: 0px 20px 60px 20px;
+}
+}
+@media all {
+#brqslm-cn {
+font-family:"Oxygen Mono", sans-serif;
+font-size: 13px;
+font-weight: 200;
+margin: 40px 0px 40px 0px;
+text-align: right;
+}
+}
+@media all {
+#brqslm-cs {
+margin: 80px 0px 0px 0px;
+display: inline;
+width: 100%;
+}
+}
+@media all {
+#brqslm-c {
+background-color: rgb(255, 255, 255);
+margin: 0px 0px 0px 0px;
+}
+}
+@media (max-width: 480px) {
+#brqslm-c {
+margin: 20px -20px 0px -20px;
+padding: 0px 20px 0px 20px;
+}
+}
+@media (max-width: 767px) {
+#brqslm-c {
+margin: 0px -20px -20px -20px;
+padding: 0px 20px 0px 20px;
+}
+}
+@media all {
+#brqslm-cd {
+text-align: left;
+font-family:"Oxygen", sans-serif;
+font-weight: 200;
+margin: 80px 0px 80px 0px;
+font-size: 30px;
+color: rgb(65, 156, 226);
+max-width: 750px;
+}
+}
+@media (max-width: 480px) {
+#brqslm-cd {
+font-size: 25px;
+margin: 60px 20px 60px 20px;
+}
+}
+@media (max-width: 767px) {
+#brqslm-cd {
+margin: 60px 20px 60px 20px;
+font-size: 28px;
+}
+}
+@media (max-width: 480px) {
+#brqslm-cr {
+padding: 0px 0px 0px 0px;
+}
+}
+@media (max-width: 767px) {
+#brqslm-cr {
+padding: 0px 20px 0px 0px;
+}
+}
+@media all {
+#brqslm-ck {
+text-align: left;
+font-family:"Oxygen", sans-serif;
+font-weight: 200;
+margin: 80px 0px 40px 0px;
+font-size: 30px;
+color: rgb(65, 156, 226);
+max-width: 750px;
+}
+}
+@media (max-width: 480px) {
+#brqslm-ck  {
+font-size: 28px;
+}
+}
+@media (min-width: 1200px) {
+#brqslm-ck {
+margin: 80px 0px 60px 0px;
+}
+}
+@media all {
+#brqslm-cm {
+font-family:"Oxygen", sans-serif;
+font-size: 25px;
+font-weight: 200;
+line-height: 35px;
+margin: 0px 0px 40px 0px;
+}
+}
+@media (min-width: 1200px) {
+#brqslm-cm {
+margin: 0px 0px 60px 0px;
+}
+}
+@media all {
+#brqslm-e a {
+font-family:"Oxygen Mono", sans-serif;
+color: rgb(65, 156, 226);
+font-size: 16px;
+margin: 6px 0px 0px 20px;
+}
+}
+@media (max-width: 480px) {
+#brqslm-e a {
+font-size: 10px;
+margin: 6px 0px 0px 0px;
+}
+}
+@media (max-width: 767px) {
+#brqslm-e a {
+margin: 8px 0px 0px 20px;
+}
+}
+@media all {
+#brqslm-d a {
+font-size: 16px;
+font-family:"Oxygen Mono", sans-serif;
+color: rgb(65, 156, 226);
+margin: 6px 0px 0px 0px;
+}
+}
+@media (max-width: 480px) {
+#brqslm-d a {
+font-size: 10px;
+margin: 6px 0px 0px 0px;
+}
+}
+@media (max-width: 767px) {
+#brqslm-d a {
+margin: 8px 0px 0px 0px;
+}
+}
+@media all {
+#brqslm-b a {
+text-decoration: none;
+font-family:"Oxygen Mono", sans-serif;
+font-size: 20px;
+color: rgb(65, 156, 226);
+margin: 6px 30px 0px 10px;
+display: inline-block;
+}
+}
+@media (max-width: 480px) {
+#brqslm-b a {
+font-size: 13px;
+margin: 6px 10px 0px 20px;
+}
+}
+@media (min-width: 480px)(max-width: 767px) {
+#brqslm-b a {
+font-size: 16px;
+margin: 8px 20px 0px 20px;
+}
+}
+@media all {
+#brqslm-cg {
+font-family:"Oxygen", sans-serif;
+font-size: 25px;
+font-weight: 200;
+margin: 0px 0px 40px 0px;
+}
+}
+@media (max-width: 480px) {
+#brqslm-cg {
+line-height: 35px;
+}
+}
+@media (min-width: 1200px) {
+#brqslm-cg {
+margin: 0px 0px 60px 0px;
+}
+}
+@media all {
+#brqslm-aw {
+font-family:"Oxygen", sans-serif;
+color: rgb(0, 0, 0);
+font-size: 25px;
+text-shadow: 0px 0px 0px;
+margin: 0px 20px 0px 20px;
+}
+}
+@media (max-width: 480px) {
+#brqslm-aw {
+font-size: 16px;
+color: rgb(0, 0, 0);
+margin: 0px 20px 0px 20px;
+}
+}
+@media all {
+#brqslm-b {
+margin: -42px 0px 20px 0px;
+text-align: left;
+}
+}
+@media (max-width: 480px) {
+#brqslm-b {
+margin: -42px 0px 20px 0px;
+}
+}
+@media (max-width: 767px) {
+#brqslm-b {
+margin: 0px 2 20px 0px;
+}
+}
+@media all {
+#brqslm-i {
+font-family:"Clash Display", sans-serif;
+font-size: 55px;
+margin: 65px 0px 0px 0px;
+font-weight: 500;
+line-height: 70px;
+text-align: right;
+color: rgb(255, 255, 255);
+}
+}
+@media (max-width: 480px) {
+#brqslm-i {
+margin: 40px 0px 0px 0px;
+text-align: center;
+font-size: 40px;
+line-height: 50px;
+}
+}
+@media (max-width: 767px) {
+#brqslm-i {
+margin: 50px 20px 0px 0px;
+}
+}
+@media (min-width: 1200px) {
+#brqslm-i {
+margin: 87px 0px 0px 0px;
+font-size: 80px;
+line-height: 100px;
+}
+}
+@media all {
+#brqslm-j {
+font-family:"Oxygen Mono", sans-serif;
+font-size: 16px;
+margin: 40px 0px 10px 530px;
+text-align: center;
+color: rgb(65, 156, 226);
+line-height: 20px;
+width: 190px;
+border-width: 1px 1px 1px 1px;
+border-style: solid solid solid solid;
+border-color: rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226);
+height: 20px;
+padding: 10px 0px 10px 0px;
+float: right;
+}
+}
+@media (max-width: 480px) {
+#brqslm-j {
+margin: 20px 20px 40px 0px;
+color: rgba(0, 0, 0, 0.00);
+opacity: 0.00;
+font-size: 12px;
+margin: 0px 0px 10px 530px;
+text-align: center;
+color: rgb(65, 156, 226);
+line-height: 16px;
+}
+}
+@media (max-width: 767px) {
+#brqslm-j {
+margin: 0px 20px 10px 0px;
+float: right;
+}
+}
+@media (min-width: 1200px) {
+#brqslm-j {
+font-size: 18px;
+line-height: 30px;
+margin: 50px 0px 10px 0px;
+padding: 10px 20px 20px 20px;
+float: right;
+width: 190px;
+}
+}
+<! -- Subtext about me on Hero in Home Page -->
+@media all {
+#brqslm-h {
+font-family:"Oxygen", sans-serif;
+font-size: 18px;
+line-height: 150%;
+text-align: right;
+font-weight: 100;
+color: rgb(241, 250, 255);
+opacity: 0.75;
+margin: 25px 0px 0px 0px;
+}
+}
+@media (max-width: 480px) {
+#brqslm-h {
+font-size: 18px;
+line-height: 150%;
+text-align: Right;
+margin: 9px 20px 0px 20px;
+}
+}
+@media (max-width: 767px) {
+#brqslm-h {
+margin: 15px 20px 20px 0px;
+font-size: 18px;
+line-height: 150%;
+text-align: right;
+}
+}
+@media (min-width: 1200px) {
+#brqslm-h {
+margin: 27px 0px 0px 0px;
+font-size: 25px;
+line-height: 150%;
+}
+}
+<! -- styles for the hero container on the home page -->
+@media all {
+#brqslm-f {
+background-color: rgb(35, 35, 35);
+margin: -25px 0px 0px 0px;
+background-image: url("img/iPhone-6-Isometric-view-Mockup.png");
+background-position: 20% 270px;
+background-size: 800px auto;
+background-repeat: no-repeat;
+background-attachment: fixed;
+background-clip: border-box;
+height: 650px;
+}
+}
+@media (min-width: 300px) and (max-width: 480px)  {
+#brqslm-f {
+height: 450px;
+margin: -25px -20px 0px -20px;
+background-size: 500px auto;
+background-position: 10px 300px;
+background-attachment: fixed;
+}
+}
+@media (min-width: 480px) and (max-width: 767px)  {
+#brqslm-f {
+height: 450px;
+margin: -25px -20px 0px -20px;
+background-size: 500px auto;
+background-position: 10px 350px;
+background-attachment: fixed;
+}
+}
+@media (min-width: 1200px) {
+#brqslm-f {
+height: 650px;
+margin: -25px 0px 0px 0px;
+background-size: 800px auto;
+background-position: 20% 230px;
+background-attachment: fixed;
+}
+}
+@media all {
+#brqslm-cl {
+font-family:"Oxygen Mono", sans-serif;
+font-size: 16px;
+margin: 3px 0px 80px 0px;
+text-align: center;
+color: rgb(65, 156, 226);
+line-height: 20px;
+float: left;
+padding: 10px 20px 10px 20px;
+border-width: 1px 1px 1px 1px;
+border-style: solid solid solid solid;
+border-color: rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226);
+}
+}
+@media (max-width: 480px) {
+#brqslm-cl {
+margin: 0px 20px 10px 25px;
+}
+}
+@media (max-width: 767px) {
+#brqslm-cl {
+margin: 0px 20px 60px 20px;
+}
+}
+@media (min-width: 1200px) {
+#brqslm-cl {
+font-size: 18px;
+line-height: 30px;
+margin: 18px 0px 80px 0px;
+}
+}
+@media all {
+#brqslm-co {
+font-family:"Oxygen", sans-serif;
+font-size: 25px;
+font-weight: 200;
+color: rgb(65, 156, 226);
+margin: 0px 8px 10px 0px;
+}
+}
+@media all {
+#brqslm-cp {
+font-family:"Oxygen", sans-serif;
+font-size: 25px;
+font-weight: 200;
+color: rgb(96, 203, 178);
+margin: 0px 0px 10px 0px;
+}
+}
+@media all {
+#brqslm-cv {
+font-family:"Oxygen", sans-serif;
+font-size: 25px;
+font-weight: 200;
+color: rgb(93, 84, 194);
+margin: 0px 0px 10px 0px;
+}
+}
+@media all {
+#brqslm-bu {
+text-align: left;
+font-family:"Oxygen", sans-serif;
+font-weight: 200;
+margin: 80px 0px 30px 0px;
+color: rgb(20, 65, 123);
+font-size: 35px;
+line-height: 50px;
+}
+}
+@media (max-width: 480px) {
+#brqslm-bu {
+margin: 80px 0px 30px 0px;
+}
+}
+@media (max-width: 767px) {
+#brqslm-bu {
+margin: 80px 0px 30px 0px;
+}
+}
+@media all {
+#brqslm-m {
+text-align: left;
+font-family:"Clash Display", sans-serif;
+font-weight: 400;
+margin: 80px 0px 30px 0px;
+color: #0088cc;
+font-size: 35px;
+line-height: 50px;
+}
+}
+@media (max-width: 480px) {
+#brqslm-m {
+margin: 80px 0px 30px 0px;
+}
+}
+@media (min-width: 768px) and (max-width: 979px) {
+#brqslm-m {
+margin: 80px 0px 30px 0px;
+}
+}
+@media all {
+#brqslm-l {
+margin: 80px 0px 51px 0px;
+}
+}
+@media (max-width: 480px) {
+#brqslm-l {
+margin: 80px 0px 51px 0px;
+}
+}
+@media (max-width: 767px) {
+#brqslm-l {
+width: 800px;
+margin: 40px -20px 80px -20px;
+padding: 0px 0px 0px 20px;
+}
+}
+@media (min-width: 1200px) {
+#brqslm-l {
+width: 1000px;
+margin: 80px 0px 80px 0px;
+}
+}
+@media all {
+#brqslm-k {
+font-family:"Oxygen Mono", sans-serif;
+font-size: 16px;
+line-height: 24px;
+margin: 0px 0px 60px 0px;
+}
+}
+@media (max-width: 767px) {
+#brqslm-k {
+margin: 0px 20px 81px 20px;
+}
+}
+@media all {
+#brqslm-ab {
+margin: 0px 0px 60px 0px;
+}
+}
+@media all {
+#brqslm-at {
+font-family:"Oxygen Mono", sans-serif;
+font-size: 16px;
+line-height: 24px;
+margin: 0px 0px 60px 0px;
+}
+}
+@media (max-width: 767px) {
+#brqslm-at {
+margin: 0px 20px 81px 20px;
+}
+}
+@media all {
+#brqslm-fn a {
+font-family:"Oxygen Mono", sans-serif;
+font-weight: 400;
+font-size: 16px;
+}
+}
+@media all {
+#brqslm-fn {
+font-family:"Oxygen Mono", sans-serif;
+font-size: 16px;
+line-height: 24px;
+margin: 40px 0px 40px 0px;
+color: rgb(53, 53, 53);
+background-color: rgb(253, 253, 255);
+padding: 10px 10px 10px 10px;
+border-width: 1px 1px 1px 1px;
+border-style: solid solid solid solid;
+border-color: rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208);
+}
+}
+@media (max-width: 767px) {
+#brqslm-fn {
+margin: 0px 20px 81px 20px;
+}
+}
+@media all {
+#brqslm-fq a {
+font-family:"Oxygen Mono", sans-serif;
+font-weight: 400;
+font-size: 16px;
+}
+}
+@media all {
+#brqslm-fq {
+font-family:"Oxygen Mono", sans-serif;
+font-size: 16px;
+line-height: 24px;
+margin: 40px 0px 40px 0px;
+color: rgb(53, 53, 53);
+background-color: rgb(253, 253, 255);
+padding: 10px 10px 10px 10px;
+border-width: 1px 1px 1px 1px;
+border-style: solid solid solid solid;
+border-color: rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208);
+}
+}
+@media (max-width: 767px) {
+#brqslm-fq {
+margin: 0px 20px 81px 20px;
+}
+}
+@media all {
+#brqslm-fl a {
+font-family:"Oxygen Mono", sans-serif;
+font-weight: 400;
+font-size: 16px;
+}
+}
+@media all {
+#brqslm-fl {
+font-family:"Oxygen Mono", sans-serif;
+font-size: 16px;
+line-height: 24px;
+margin: 40px 0px 40px 0px;
+color: rgb(53, 53, 53);
+background-color: rgb(253, 253, 255);
+padding: 10px 10px 10px 10px;
+border-width: 1px 1px 1px 1px;
+border-style: solid solid solid solid;
+border-color: rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208);
+}
+}
+@media (max-width: 767px) {
+#brqslm-fl {
+margin: 0px 20px 81px 20px;
+}
+}
+@media all {
+#brqslm-fo a {
+font-family:"Oxygen Mono", sans-serif;
+font-weight: 400;
+font-size: 16px;
+}
+}
+@media all {
+#brqslm-fo {
+font-family:"Oxygen Mono", sans-serif;
+font-size: 16px;
+line-height: 24px;
+margin: 40px 0px 40px 0px;
+color: rgb(53, 53, 53);
+background-color: rgb(253, 253, 255);
+padding: 10px 10px 10px 10px;
+border-width: 1px 1px 1px 1px;
+border-style: solid solid solid solid;
+border-color: rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208);
+}
+}
+@media (max-width: 767px) {
+#brqslm-fo {
+margin: 0px 20px 81px 20px;
+}
+}
+@media all {
+#brqslm-q {
+text-align: left;
+font-family:"Oxygen", sans-serif;
+font-weight: 200;
+margin: 80px 0px 30px 0px;
+color: rgb(83, 151, 190);
+font-size: 35px;
+line-height: 50px;
+}
+}
+@media (max-width: 480px) {
+#brqslm-q {
+margin: 54px 0px 30px 0px;
+}
+}
+@media (max-width: 767px) {
+#brqslm-q {
+margin: 80px 0px 30px 0px;
+}
+}
+@media all {
+#brqslm-o {
+font-family:"Oxygen Mono", sans-serif;
+font-size: 16px;
+margin: 0px 0px 80px 0px;
+text-align: center;
+color: rgb(65, 156, 226);
+line-height: 20px;
+border-width: 1px 1px 1px 1px;
+border-style: solid solid solid solid;
+border-color: rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226);
+padding: 10px 0px 10px 0px;
+}
+}
+@media (max-width: 480px) {
+#brqslm-o {
+}
+}
+@media (max-width: 767px) {
+#brqslm-o {
+margin: 0px 20px 10px 0px;
+width: 200px;
+}
+}
+@media (min-width: 1200px) {
+#brqslm-o {
+font-size: 18px;
+line-height: 30px;
+margin: 18px 0px 10px 0px;
+}
+}
+@media all {
+#brqslm-s {
+font-family:"Oxygen Mono", sans-serif;
+font-size: 16px;
+margin: 0px 0px 80px 0px;
+text-align: center;
+color: rgb(65, 156, 226);
+line-height: 20px;
+border-width: 1px 1px 1px 1px;
+border-style: solid solid solid solid;
+border-color: rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226);
+padding: 10px 0px 10px 0px;
+}
+}
+@media (max-width: 480px) {
+#brqslm-s {
+margin: 0px 0px 10px 0px;
+}
+}
+@media (max-width: 767px) {
+#brqslm-s {
+margin: 0px 0px 10px 0px;
+width: 200px;
+}
+}
+@media (min-width: 1200px) {
+#brqslm-s {
+font-size: 18px;
+line-height: 30px;
+margin: 18px 0px 10px 0px;
+}
+}
+@media all {
+#brqslm-bw {
+font-family:"Oxygen Mono", sans-serif;
+font-size: 16px;
+margin: 0px 0px 70px 0px;
+text-align: center;
+color: rgb(65, 156, 226);
+line-height: 20px;
+border-width: 1px 1px 1px 1px;
+border-style: solid solid solid solid;
+border-color: rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226) rgb(65, 156, 226);
+padding: 10px 0px 10px 0px;
+}
+}
+@media (max-width: 480px) {
+#brqslm-bw {
+margin: 0px 0px 10px 0px;
+}
+}
+@media (max-width: 767px) {
+#brqslm-bw {
+margin: 0px 0px 10px 0px;
+width: 200px;
+}
+}
+@media (min-width: 1200px) {
+#brqslm-bw {
+font-size: 18px;
+line-height: 30px;
+margin: 12px 0px 10px 0px;
+}
+}
+@media (max-width: 480px) {
+#brqslm-p {
+margin: 20px -20px 0px -20px;
+padding: 0px 20px 0px 20px;
+}
+}
+@media (max-width: 767px) {
+#brqslm-p {
+margin: 20px -20px 0px -20px;
+padding: 0px 20px 0px 20px;
+}
+}
+@media all {
+#brqslm-r {
+margin: 80px 0px 51px 0px;
+}
+}
+@media (max-width: 480px) {
+#brqslm-r {
+margin: 58px 0px 0px 0px;
+}
+}
+@media (max-width: 767px) {
+#brqslm-r {
+margin: 40px 0px 80px 0px;
+}
+}
+@media (min-width: 1200px) {
+#brqslm-r {
+width: 1000px;
+margin: 80px 0px 80px 0px;
+}
+}
+@media all {
+#brqslm-bt {
+margin: 80px 0px 51px 0px;
+}
+}
+@media (max-width: 480px) {
+#brqslm-bt {
+padding: 0px 0px 0px 0px;
+}
+}
+@media (max-width: 767px) {
+#brqslm-bt {
+margin: 40px 0px 80px 0px;
+}
+}
+@media (min-width: 1200px) {
+#brqslm-bt {
+width: 1000px;
+margin: 80px 0px 80px 0px;
+}
+}
+@media all {
+#brqslm-a {
+margin: 80px 0px 80px 0px;
+}
+}
+@media all {
+#brqslm-u {
+background-color: rgba(168, 169, 183, 0.13);
+margin: -0px 0px 0px 0px;
+background-image: url("none");
+background-position: 0% 0%;
+background-size: auto auto;
+background-repeat: repeat;
+background-attachment: scroll;
+background-clip: border-box;
+}
+}
+@media (max-width: 480px) {
+#brqslm-u {
+margin: 20px -20px 0px -20px;
+padding: 0px 20px 0px 20px;
+}
+}
+@media (max-width: 767px) {
+#brqslm-u {
+margin: 0px -20px 0px -20px;
+padding: 0px 20px 0px 20px;
+}
+}
+@media all {
+#brqslm-ci a {
+font-family:"Oxygen Mono", sans-serif;
+font-weight: 400;
+font-size: 16px;
+}
+}
+@media all {
+#brqslm-ci {
+font-family:"Oxygen Mono", sans-serif;
+font-size: 16px;
+line-height: 24px;
+margin: 40px 0px 0px 0px;
+color: rgb(53, 53, 53);
+background-color: rgba(168, 169, 183, 0.13);
+padding: 10px 10px 10px 10px;
+border-width: 1px 1px 1px 1px;
+border-style: solid solid solid solid;
+border-color: rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208);
+}
+}
+@media (max-width: 767px) {
+#brqslm-ci {
+margin: 0px 20px 40px 20px;
+}
+}
+@media all {
+#brqslm-ff a {
+font-family:"Oxygen Mono", sans-serif;
+font-weight: 400;
+font-size: 16px;
+}
+}
+@media all {
+#brqslm-ff {
+font-family:"Oxygen Mono", sans-serif;
+font-size: 16px;
+line-height: 24px;
+margin: 20px 0px 0px 0px;
+color: rgb(53, 53, 53);
+background-color: rgba(168, 169, 183, 0.13);
+padding: 10px 10px 10px 10px;
+border-width: 1px 1px 1px 1px;
+border-style: solid solid solid solid;
+border-color: rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208);
+}
+}
+@media (max-width: 767px) {
+#brqslm-ff {
+margin: 0px 20px 40px 20px;
+}
+}
+@media all {
+#brqslm-fj a {
+font-family:"Oxygen Mono", sans-serif;
+font-weight: 400;
+font-size: 16px;
+}
+}
+@media all {
+#brqslm-fj {
+font-family:"Oxygen Mono", sans-serif;
+font-size: 16px;
+line-height: 24px;
+margin: 20px 0px 60px 0px;
+color: rgb(53, 53, 53);
+background-color: rgba(168, 169, 183, 0.13);
+padding: 10px 10px 10px 10px;
+border-width: 1px 1px 1px 1px;
+border-style: solid solid solid solid;
+border-color: rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208) rgb(208, 208, 208);
+}
+}
+@media (max-width: 767px) {
+#brqslm-fj {
+margin: 0px 20px 81px 20px;
+}
+}
+@media all {
+#brqslm-ce {
+margin: 0px 0px 0px 0px;
+border-width: 1px 0 0 0;
+border-style: solid none none none;
+border-color: rgb(208, 208, 208) transparent transparent transparent;
+}
+}
+@media (max-width: 480px) {
+#brqslm-ce {
+margin: -42px -20px 0px -20px;
+padding: 0px 0px 0px 0px;
+}
+}
+@media (max-width: 767px) {
+#brqslm-ce {
+margin: 20px -20px 0px -20px;
+padding: 0px 0px 0px 0px;
+}
+}
+@media all {
+#brqslm-n {
+margin: 0px 0px 40px 0px;
+font-family:"Oxygen Mono", sans-serif;
+font-size: 16px;
+line-height: 24px;
+}
+}
+@media all {
+#brqslm-t {
+margin: 0px 0px 40px 0px;
+font-family:"Oxygen Mono", sans-serif;
+text-align: left;
+font-size: 16px;
+line-height: 24px;
+}
+}
+@media (max-width: 480px) {
+#brqslm-t {
+margin: 0px 0px 20px 0px;
+}
+}
+@media (max-width: 767px) {
+#brqslm-t {
+margin: 0px 0px 40px 0px;
+}
+}
+@media all {
+#brqslm-bv {
+margin: 0px 0px 40px 0px;
+font-family:"Roboto Mono", sans-serif;
+font-size: 16px;
+line-height: 24px;
+}
+}
+@media (max-width: 480px) {
+#brqslm-bv {
+margin: 0px 0px 20px 0px;
+}
+}
+@media (max-width: 767px) {
+#brqslm-bv {
+margin: 0px 0px 40px 0px;
+}
+}

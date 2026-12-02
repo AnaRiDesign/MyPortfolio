@@ -1,0 +1,92 @@
+{
+  "primitive": {
+    "color": {
+      "blue": { "500": { "value": "#3B82F6" }, "600": { "value": "#2563EB" }, "700": { "value": "#1D4ED8" } },
+      "slate": { "50": { "value": "#F8FAFC" }, "100": { "value": "#F1F5F9" }, "200": { "value": "#E2E8F0" }, "600": { "value": "#475569" } },
+      "red": { "600": { "value": "#DC2626" } },
+      "emerald": { "600": { "value": "#059669" } },
+      "amber": { "500": { "value": "#F59E0B" } },
+      "graph": {
+        "indigo": { "value": "#6366F1" },
+        "cyan": { "value": "#22D3EE" },
+        "violet": { "value": "#A78BFA" }
+      },
+      "white": { "value": "#FFFFFF" }
+    },
+    "size": {
+      "font": {
+        "xs": { "value": "10px" },
+        "sm": { "value": "12px" },
+        "base": { "value": "14px" },
+        "lg": { "value": "24px" },
+        "hero": { "value": "48px" }
+      },
+      "spacing": {
+        "4": { "value": "4px" },
+        "8": { "value": "8px" },
+        "16": { "value": "16px" },
+        "32": { "value": "32px" },
+        "64": { "value": "64px" }
+      }
+    },
+    "radius": {
+      "none": { "value": "0px" },
+      "md": { "value": "8px" },
+      "full": { "value": "9999px" }
+    }
+  },
+  "semantic": {
+    "color": {
+      "action": {
+        "primary": { "value": "{primitive.color.blue.600}" },
+        "primary-hover": { "value": "{primitive.color.blue.700}" },
+        "secondary": { "value": "{primitive.color.slate.600}" },
+        "link": { "value": "{primitive.color.blue.500}" }
+      },
+      "feedback": {
+        "danger": { "value": "{primitive.color.red.600}" },
+        "success": { "value": "{primitive.color.emerald.600}" },
+        "warning": { "value": "{primitive.color.amber.500}" }
+      },
+      "surface": {
+        "page": { "value": "{primitive.color.slate.50}" },
+        "card": { "value": "{primitive.color.white}" },
+        "border": { "value": "{primitive.color.slate.200}" }
+      },
+      "data": {
+        "series-1": { "value": "{primitive.color.graph.indigo}" },
+        "series-2": { "value": "{primitive.color.graph.cyan}" },
+        "series-3": { "value": "{primitive.color.graph.violet}" }
+      }
+    },
+    "typography": {
+      "display": { "value": "{primitive.size.font.hero}" },
+      "title": { "value": "{primitive.size.font.lg}" },
+      "body": { "value": "{primitive.size.font.base}" },
+      "subtext": { "value": "{primitive.size.font.sm}" },
+      "caption": { "value": "{primitive.size.font.xs}" }
+    },
+    "layout": {
+      "gap-tight": { "value": "{primitive.size.spacing.4}" },
+      "gap-standard": { "value": "{primitive.size.spacing.16}" },
+      "padding-card": { "value": "{primitive.size.spacing.24}" },
+      "margin-section": { "value": "{primitive.size.spacing.32}" }
+    }
+  },
+  "component": {
+    "button": {
+      "primary-bg": { "value": "{semantic.color.action.primary}" },
+      "secondary-bg": { "value": "{semantic.color.action.secondary}" },
+      "radius": { "value": "{primitive.radius.md}" }
+    },
+    "card": {
+      "bg": { "value": "{semantic.color.surface.card}" },
+      "border": { "value": "{semantic.color.surface.border}" },
+      "padding": { "value": "{semantic.layout.padding-card}" }
+    },
+    "chart": {
+      "line-spend": { "value": "{semantic.color.data.series-1}" },
+      "line-clicks": { "value": "{semantic.color.data.series-2}" }
+    }
+  }
+}
